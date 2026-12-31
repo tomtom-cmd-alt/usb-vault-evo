@@ -25,7 +25,13 @@ page misbehaves, the zip's `python stage.py` is the proven path.
 
 ## Licence
 
-The resident, the installer and the Python stager derive from
-[rEVOluTIon](https://github.com/Adamkadaban/rEVOluTIon) (GPL-3.0) and are
-distributed under the same licence. The complete corresponding source ships
-in the zip and is readable on `files.html`.
+GPL-3.0 (the full text is in `LICENSE`). The resident, its installer and the
+Python stager in the zip derive from
+[rEVOluTIon](https://github.com/Adamkadaban/rEVOluTIon),
+which is GPL-3.0, so they are distributed under the same licence; this site's
+own code carries it too. The complete corresponding source ships in the zip
+and is readable on `files.html`.
+
+The Kermit/CBOR protocol layer (`evo.js`) is a port of Evo-Programming's
+[`evo_usb.py`](https://github.com/Evo-Programming/evo_usb_py), which is used
+here with thanks and attribution; that repository ships no licence file.
