@@ -6,7 +6,7 @@ user through the on-calculator steps.
 
 * `index.html` — installer, on-device instructions, how it works, troubleshooting
 * `files.html` — every file of the project zip, readable online
-* `usb-vault-evo-v0.0.5-tile.zip` — the project zip (download)
+* `usb-vault-evo-v0.0.6-tile.zip` — the project zip (download)
 
 ## Build
 
